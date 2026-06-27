@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: "Josefin Sans", "DM Sans", Arial, sans-serif;
+    color: #ffffff;
+    background:
+        radial-gradient(circle at 11% 11%, rgba(197, 225, 255, 0.76) 0 15%, transparent 34%),
+        radial-gradient(circle at 77% 13%, rgba(31, 84, 148, 0.76) 0 15%, transparent 34%),
+        radial-gradient(circle at 75% 92%, rgba(0, 43, 103, 0.9) 0 12%, transparent 28%),
+        radial-gradient(circle at 27% 72%, rgba(0, 60, 128, 0.68) 0 16%, transparent 33%),
+        linear-gradient(135deg, #8cc5fc 0%, #5b9de8 36%, #2e73bd 67%, #14539b 100%);
+}
+
+.container {
+    width: min(100vw, 740px);
+    min-height: min(100vh, 740px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 118px 28px 160px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 45% 52%, rgba(52, 105, 176, 0.3) 0 13%, transparent 34%),
+        linear-gradient(135deg, rgba(174, 214, 253, 0.22), rgba(0, 56, 123, 0.08));
+    box-shadow: none;
+    transition: none;
+}
+
+.container:hover {
+    transform: none;
+}
+
+.container::before {
+    content: "";
+    width: 96px;
+    height: 96px;
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 50% 34%, transparent 0 12px, #ffffff 13px 15px, transparent 16px),
+        radial-gradient(ellipse at 50% 73%, transparent 0 27px, #ffffff 28px 31px, transparent 32px),
+        #063a80;
+    box-shadow: 0 10px 24px rgba(0, 35, 97, 0.24);
+}
+
+.container::after {
+    content: "";
+    width: 46px;
+    height: 28px;
+    position: absolute;
+    top: 201px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 3px solid #ffffff;
+    border-top-left-radius: 46px;
+    border-top-right-radius: 46px;
+    border-bottom: 0;
+}
+
+.title {
+    width: 100%;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    text-transform: none;
+}
+
+h2.title {
+    margin: 120px 0 44px;
+    font-size: 0;
+    font-weight: 300;
+    letter-spacing: 0;
+}
+
+h2.title::after {
+    content: "CUSTOMER LOGIN";
+    display: block;
+    font-size: clamp(24px, 3.7vw, 29px);
+    font-weight: 300;
+    letter-spacing: 9px;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 1px 8px rgba(18, 72, 143, 0.2);
+}
+
+.field {
+    width: min(100%, 296px);
+    display: grid;
+    gap: 28px;
+    padding: 0;
+}
+
+.field h4 {
+    width: 100%;
+    height: 26px;
+    margin-bottom: 6px;
+    position: relative;
+    overflow: visible;
+    font-size: 0;
+}
+
+.field h4::before {
+    position: absolute;
+    left: 2px;
+    top: 0;
+    width: 22px;
+    height: 22px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 18px;
+}
+
+.field h4.username::before {
+    content: "\2709";
+}
+
+.field h4.password::before {
+    content: "";
+    top: -5px;
+    background:
+        linear-gradient(#ffffff, #ffffff) center bottom / 15px 12px no-repeat,
+        radial-gradient(ellipse at center, transparent 0 7px, #ffffff 8px 10px, transparent 11px) center top / 22px 18px no-repeat;
+}
+
+.field h4.username::after,
+.field h4.password::after {
+    position: absolute;
+    left: 50px;
+    top: 0;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 18px;
+    color: rgba(255, 255, 255, 0.92);
+    white-space: nowrap;
+}
+
+.field h4.username::after {
+    content: "Email ID";
+}
+
+.field h4.password::after {
+    content: "Password";
+}
+
+input {
+    width: 100%;
+    height: 36px;
+    margin: 0;
+    padding: 0 4px 8px 50px;
+    border: 0;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.86);
+    border-radius: 0;
+    outline: none;
+    background: transparent;
+    color: transparent;
+    text-shadow: 0 0 0 #ffffff;
+    font: 400 18px/1 "Josefin Sans", "DM Sans", Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+input::placeholder {
+    color: transparent;
+}
+
+.forget {
+    width: min(100%, 296px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 47px 0 0;
+    padding: 0;
+}
+
+.forget::before {
+    content: "\2713  Remember me";
+    display: block;
+    font: 400 12px/1 "DM Sans", Arial, sans-serif;
+    color: #ffffff;
+}
+
+.forget a {
+    color: #ffffff;
+    font: italic 400 12px/1 "DM Sans", Arial, sans-serif;
+    text-decoration: none;
+}
+
+.forget a::first-letter {
+    text-transform: uppercase;
+}
+
+.enter {
+    width: min(100%, 312px);
+    margin: 36px 0 0;
+    padding: 0;
+}
+
+.Login {
+    width: 100%;
+    height: 52px;
+    cursor: pointer;
+    border: 0;
+    background: #06468e;
+    color: #ffffff;
+    font: 700 14px/1 "Josefin Sans", "DM Sans", Arial, sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    box-shadow: 0 16px 28px rgba(0, 42, 102, 0.15);
+}
+
+.Login:hover,
+.Login:focus-visible {
+    background: #043f82;
+}
+
+@media (max-width: 520px) {
+    .container {
+        width: 100vw;
+        min-height: 100vh;
+        padding-inline: 26px;
+    }
+
+    .container::before {
+        top: 118px;
+    }
+
+    .container::after {
+        top: 179px;
+    }
+
+    h2.title {
+        margin-top: 110px;
+    }
+
+    h2.title::after {
+        letter-spacing: 5px;
+    }
+}

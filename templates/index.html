@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet"> -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<title>Login UI</title>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">
+            <img src="" alt="">
+        </div>
+        <div class="title">
+            <h2 class="title">
+                Login Page
+            </h2>
+        </div>
+    <form action="/form" method="POST">
+        <div class="field">
+            <h4 class="username">Enter your Username:</h4>
+            <input type="email" name="username" required class="username" placeholder="Enter your username">
+            <h4 class="password">Enter your Password:</h4>
+            <input type="password" name="password" required placeholder="Enter your password">
+        </div>
+        <div class="forget">
+            <a href="#">forgot password?</a>
+        </div>
+
+            <button class="Login" type="submit">
+                Login
+            </button>
+    </form>
+    </div>
+</body>
+</html>
